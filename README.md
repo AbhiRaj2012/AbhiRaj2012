@@ -1,63 +1,13 @@
-<p align='center' style='margin: 16px 4px 8px;'>
-    <img src="./assets/greetings.gif" alt="Hello World" />
+<p>
+<picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/hero-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/hero.svg" width="100%" align="top" alt="Abhishek Raj. I build with sensors, phones and language models."></picture>
+<a href="https://github.com/AbhiRaj2012/tenjin-backend"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/tenjin-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/tenjin.svg" width="75%" align="top" alt="Tenjin. An AI tutor for speaking Japanese. Order at a konbini or find your way around Tokyo, and it answers out loud. React, Node.js, WebSockets, Gemma"></picture></a><a href="https://tenjin-a1059.web.app"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/tenjin-demo-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/tenjin-demo.svg" width="25%" align="top" alt="Try it live: Tenjin"></picture></a>
+<a href="https://github.com/AbhiRaj2012/GemmaVigil"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/gemmavigil-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/gemmavigil.svg" width="50%" align="top" alt="GemmaVigil. One model takes hostile prompts. A second one judges its answers. Python, Streamlit, Ollama"></picture></a><a href="https://github.com/AbhiRaj2012/gemini-web-scraper"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/scraper-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/scraper.svg" width="50%" align="top" alt="Gemini web scraper. Say what you want from a page and get a CSV back. Python, Gemini, Playwright"></picture></a>
+<a href="https://github.com/AbhiRaj2012/Raho-Rooms"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/raho-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/raho.svg" width="50%" align="top" alt="Raho Rooms. Budget rooms, flats and PGs for students and families. Android"></picture></a><a href="https://github.com/AbhiRaj2012/PDF_Invert_Pro"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/pdf-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/pdf.svg" width="50%" align="top" alt="PDF Invert Pro. Turns bright PDFs into dark ones that are easier to read. Python, PyMuPDF"></picture></a>
+<a href="https://github.com/AbhiRaj2012/-Fingerprint-Based-Smart-Door-Lock-System"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/lock-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/lock.svg" width="50%" align="top" alt="Fingerprint lock. Your phone&#x27;s fingerprint reader opens the door."></picture></a><a href="https://github.com/AbhiRaj2012/No_Contact_Temperature_Sensor"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/thermo-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/thermo.svg" width="50%" align="top" alt="No-touch thermometer. Reads temperature from a distance."></picture></a>
+<a href="https://github.com/AbhiRaj2012/Heart_Beat_Monitor"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/heart-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/heart.svg" width="50%" align="top" alt="Heart beat monitor. A pulse sensor with BPM on an LCD."></picture></a><a href="https://github.com/AbhiRaj2012/Arduino_Uno_Based_Calculator"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/calc-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/calc.svg" width="50%" align="top" alt="Arduino calculator. An Uno, a 4x4 keypad and an LCD."></picture></a>
+<picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/tools-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/tools.svg" width="100%" align="top" alt="Tools I use: Python, Java, C, JavaScript, React, Node.js, Android Studio, Arduino, Streamlit, WordPress, Photoshop, Premiere Pro, MySQL, Firebase, Azure"></picture>
+<picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/output/live-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/output/live.svg" width="100%" align="top" alt="A snake eating my contribution graph, with my contribution and streak counts below it"></picture>
+<a href="mailto:abhishek.raj.08.20@gmail.com"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/email-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/email.svg" width="50%" align="top" alt="Email: abhishek.raj.08.20@gmail.com"></picture></a><a href="https://www.instagram.com/abhishek_raj2012/"><picture><source media="(max-width: 1000px)" srcset="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/instagram-m.svg"><img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/main/assets/board/instagram.svg" width="50%" align="top" alt="Instagram: @abhishek_raj2012"></picture></a>
 </p>
-<h2 align="center">Hi 👋! My name is Abhishek Raj</h2>
 
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbhiRaj2012&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=AbhiRaj2012&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-</div>
-
-###
-
-<img align="right" height="163" src="https://digiportfolio.online/wp-content/uploads/2024/06/cropped-newLogoTransparentReduce.png"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="56" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="56" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ps" height="56" alt="adobephotoshop logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="56" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=wordpress" height="56" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="56" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="56" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pr" height="56" alt="adobepremierepro logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=azure" height="56" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="56" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=arduino" height="56" alt="arduino logo"  />
-</div>
-
-###
-
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="linkedin logo"  />
-  <a href="https://www.instagram.com/abhishek_raj2012/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="instagram logo"  />
-  </a>
-  <a href="abhishek.raj.08.20@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="50" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/AbhiRaj2012/AbhiRaj2012/output/snake.svg" alt="Snake animation" />
-
-###
-
-###
+A few small games I made along the way: [Snake](https://github.com/AbhiRaj2012/Snake-Game), [Pong](https://github.com/AbhiRaj2012/The-Pong-Game), [Road Crossing](https://github.com/AbhiRaj2012/Road_Crossing_Game), [Mine Hunter](https://github.com/AbhiRaj2012/Mine-Hunter) and [Quiz](https://github.com/AbhiRaj2012/Quiz-Game).

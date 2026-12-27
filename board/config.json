@@ -1,0 +1,46 @@
+{
+  "user": "AbhiRaj2012",
+  "name": "Abhishek Raj",
+  "intro": "I build with sensors, phones and language models.",
+  "chip_mark": "AbhiRaj2012",
+  "lcd": [
+    ["HELLO, WORLD!", "I'M ABHISHEK"],
+    ["NAMASTE, WORLD!", "I WIRE SENSORS"],
+    ["BONJOUR, WORLD!", "I BUILD AI TOOLS"],
+    ["CIAO, WORLD!", "I BUILD APPS"],
+    ["HOLA, WORLD!", "I CODE GAMES"],
+    ["NI HAO, WORLD!", "COME SAY HI"]
+  ],
+  "feature": {
+    "id": "tenjin",
+    "title": "Tenjin",
+    "text": "An AI tutor for speaking Japanese. Order at a konbini or find your way around Tokyo, and it answers out loud.",
+    "stack": "React, Node.js, WebSockets, Gemma",
+    "url": "https://github.com/AbhiRaj2012/tenjin-backend",
+    "button": {"id": "tenjin-demo", "title": "Try it live", "url": "https://tenjin-a1059.web.app"}
+  },
+  "projects": [
+    {"id": "gemmavigil", "title": "GemmaVigil", "text": "One model takes hostile prompts. A second one judges its answers.", "stack": "Python, Streamlit, Ollama", "url": "https://github.com/AbhiRaj2012/GemmaVigil"},
+    {"id": "scraper", "title": "Gemini web scraper", "text": "Say what you want from a page and get a CSV back.", "stack": "Python, Gemini, Playwright", "url": "https://github.com/AbhiRaj2012/gemini-web-scraper"},
+    {"id": "raho", "title": "Raho Rooms", "text": "Budget rooms, flats and PGs for students and families.", "stack": "Android", "url": "https://github.com/AbhiRaj2012/Raho-Rooms"},
+    {"id": "pdf", "title": "PDF Invert Pro", "text": "Turns bright PDFs into dark ones that are easier to read.", "stack": "Python, PyMuPDF", "url": "https://github.com/AbhiRaj2012/PDF_Invert_Pro"}
+  ],
+  "hardware": [
+    {"id": "lock", "title": "Fingerprint lock", "text": "Your phone's fingerprint reader opens the door.", "url": "https://github.com/AbhiRaj2012/-Fingerprint-Based-Smart-Door-Lock-System"},
+    {"id": "thermo", "title": "No-touch thermometer", "text": "Reads temperature from a distance.", "url": "https://github.com/AbhiRaj2012/No_Contact_Temperature_Sensor"},
+    {"id": "heart", "title": "Heart beat monitor", "text": "A pulse sensor with BPM on an LCD.", "url": "https://github.com/AbhiRaj2012/Heart_Beat_Monitor"},
+    {"id": "calc", "title": "Arduino calculator", "text": "An Uno, a 4x4 keypad and an LCD.", "url": "https://github.com/AbhiRaj2012/Arduino_Uno_Based_Calculator"}
+  ],
+  "tools": ["Python", "Java", "C", "JavaScript", "React", "Node.js", "Android Studio", "Arduino", "Streamlit", "WordPress", "Photoshop", "Premiere Pro", "MySQL", "Firebase", "Azure"],
+  "contacts": [
+    {"id": "email", "title": "Email", "text": "abhishek.raj.08.20@gmail.com", "url": "mailto:abhishek.raj.08.20@gmail.com"},
+    {"id": "instagram", "title": "Instagram", "text": "@abhishek_raj2012", "url": "https://www.instagram.com/abhishek_raj2012/"}
+  ],
+  "early_games": [
+    ["Snake", "https://github.com/AbhiRaj2012/Snake-Game"],
+    ["Pong", "https://github.com/AbhiRaj2012/The-Pong-Game"],
+    ["Road Crossing", "https://github.com/AbhiRaj2012/Road_Crossing_Game"],
+    ["Mine Hunter", "https://github.com/AbhiRaj2012/Mine-Hunter"],
+    ["Quiz", "https://github.com/AbhiRaj2012/Quiz-Game"]
+  ]
+}
